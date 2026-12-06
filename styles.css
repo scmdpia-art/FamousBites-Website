@@ -1,0 +1,209 @@
+/* ===== CHALLENGE #12: HOW TOS (ADD-ON) ===== */
+#slideshow, #stats { margin-bottom: 30px; }
+
+/* How To: Slideshow */
+.slideshow { position: relative; max-width: 700px; margin: 16px 0; background-color: #ffffff; border: 1px solid #d9c9b3; border-radius: 8px; overflow: hidden; }
+.slide { display: none; position: relative; }
+.slide img { display: block; width: 100%; height: 320px; object-fit: cover; }
+.slide-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 16px; background-color: rgba(39, 45, 40, 0.75); color: #ffffff; font-size: 16px; font-weight: bold; }
+.slide-prev, .slide-next { position: absolute; top: 137px; z-index: 2; border: none; background-color: rgba(0, 0, 0, 0.5); color: #ffffff; padding: 12px 16px; font-size: 18px; cursor: pointer; }
+.slide-prev { left: 0; border-radius: 0 6px 6px 0; }
+.slide-next { right: 0; border-radius: 6px 0 0 6px; }
+.slide-prev:hover, .slide-next:hover { background-color: rgba(128, 0, 0, 0.85); }
+.dots { text-align: center; padding: 10px 0; }
+.dot { display: inline-block; width: 12px; height: 12px; margin: 0 4px; border-radius: 50%; background-color: #cfc4b5; cursor: pointer; }
+.dot.active, .dot:hover { background-color: #800000; }
+.fade { animation: fade 1s; }
+@keyframes fade { from { opacity: 0.4; } to { opacity: 1; } }
+
+/* How To: Modal Image (the modal is created by script.js) */
+.modal { display: none; position: fixed; z-index: 300; left: 0; top: 0; width: 100%; height: 100%; box-sizing: border-box; padding: 20px; background-color: rgba(0, 0, 0, 0.85); flex-direction: column; align-items: center; justify-content: center; }
+.modal-content { max-width: 90%; max-height: 75%; object-fit: contain; border-radius: 6px; }
+.modal-caption { margin-top: 12px; color: #ffffff; font-size: 16px; text-align: center; }
+.modal-close { position: absolute; top: 12px; right: 30px; color: #ffffff; font-size: 40px; font-weight: bold; cursor: pointer; }
+.modal-close:hover { color: #f4a460; }
+
+/* How To: Alerts */
+.alert { position: relative; padding: 14px 44px 14px 18px; margin-bottom: 20px; background-color: #486b55; color: #ffffff; border-radius: 6px; transition: opacity 0.6s; }
+.closebtn { position: absolute; top: 8px; right: 16px; font-size: 26px; line-height: 1; font-weight: bold; cursor: pointer; }
+.closebtn:hover { color: #fbe3c4; }
+
+/* How To: Toggle Switch */
+.switch { position: relative; display: inline-block; width: 52px; height: 28px; vertical-align: middle; }
+.switch input { position: absolute; opacity: 0; width: 0; height: 0; padding: 0; border: 0; margin: 0; }
+.slider { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: #cfc4b5; border-radius: 28px; cursor: pointer; transition: 0.3s; }
+.slider:before { position: absolute; content: ""; height: 20px; width: 20px; left: 4px; bottom: 4px; background-color: #ffffff; border-radius: 50%; transition: 0.3s; }
+.switch input:checked + .slider { background-color: #800000; }
+.switch input:focus + .slider { box-shadow: 0 0 0 3px #f7e8d7; }
+.switch input:checked + .slider:before { transform: translateX(24px); }
+.switch-text { margin-left: 10px; vertical-align: middle; color: #24221f; }
+
+/* How To: Loader (the loader is created by script.js) */
+.loader-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 1000; display: flex; align-items: center; justify-content: center; background-color: #fffaf2; transition: opacity 0.5s; }
+.loader { width: 56px; height: 56px; border: 8px solid #f7e8d7; border-top: 8px solid #800000; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+/* How To: Progress Bars */
+.skill-label { margin: 10px 0 4px 0; font-size: 14px; font-weight: bold; color: #24221f; }
+.skill-track { background-color: #eee5d9; border-radius: 6px; overflow: hidden; }
+.skill-bar { box-sizing: border-box; padding: 5px 8px 5px 0; background-color: #486b55; color: #ffffff; font-size: 13px; font-weight: bold; text-align: right; }
+
+/* Phone adjustments for the new features */
+@media (max-width: 600px) {
+    .slide img { height: 200px; }
+    .slide-prev, .slide-next { top: 77px; }
+    .modal-close { right: 16px; }
+}
+
+body { font-family: Arial, Helvetica, sans-serif; background-color: #fffaf2; color: #800000; margin: 0; }
+
+/* HEADER + MENU */
+#header { padding: 18px 7%; border-bottom: 1px solid #eee5d9; background-color: #fffaf2; overflow: hidden; }
+.logo { float: left; font-family: Georgia, serif; font-size: 25px; font-weight: bold; color: #f4a460; }
+.logo span { color: #800000; }
+.logo img { vertical-align: middle; }
+#nav { float: right; }
+#nav ul { list-style: none; margin: 0; padding: 0; }
+#nav li { display: inline-block; }
+#nav a { display: block; color: #24221f; text-decoration: none; padding: 8px 14px; font-size: 14px; font-weight: bold; border-radius: 4px; }
+#nav a:hover { background-color: #800000; color: #ffffff; }
+#nav a.active { border-bottom: 3px solid #800000; border-radius: 4px 4px 0 0; }
+
+/* HERO */
+#hero { background-color: #f7e8d7; padding: 60px 7%; }
+#hero p { max-width: 520px; color: #655e56; line-height: 1.7; }
+#hero h1 { font-family: Georgia, serif; font-size: clamp(30px, 6vw, 52px); line-height: 1.05; margin: 14px 0; max-width: 560px; }
+.cta { display: inline-block; padding: 13px 22px; background-color: #800000; color: #ffffff; text-decoration: none; font-weight: bold; }
+
+/* PAGE LAYOUT: main content + sidebar */
+.layout { display: flex; gap: 40px; align-items: flex-start; padding: 0 7%; }
+#content { flex: 1; min-width: 0; padding: 40px 0 50px 0; }
+#sidebar { width: 260px; margin: 40px 0 50px 0; padding: 20px; background-color: #ffffff; border: 1px solid #d9c9b3; }
+#sidebar h3 { margin-top: 0; }
+#sidebar ul { padding-left: 18px; }
+
+/* TEXT + CONTENT */
+.eyebrow { color: #486b55; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: bold; }
+h2 { font-family: Georgia, serif; font-size: clamp(22px, 3.5vw, 30px); margin: 8px 0; }
+h3 { font-family: Georgia, serif; font-size: 20px; margin-bottom: 6px; }
+.sub { color: #77716a; }
+.tag { color: #486b55; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; }
+.recipe-photo { width: 100%; max-width: 320px; height: 220px; object-fit: cover; border-radius: 8px; display: block; margin: 12px 0; }
+article { margin-bottom: 40px; }
+table { border-collapse: collapse; width: 100%; background-color: #ffffff; }
+caption { text-align: left; font-weight: bold; padding: 6px 0; }
+th, td { border: 1px solid #d9c9b3; padding: 8px 12px; text-align: left; }
+th { background-color: #486b55; color: #ffffff; }
+a { color: #e9873d; }
+fieldset { border: 1px solid #d9c9b3; background-color: #ffffff; max-width: 600px; padding: 20px 24px; }
+legend { color: #800000; font-weight: bold; padding: 0 8px; }
+input, select, textarea { padding: 6px; border: 1px solid #cfc4b5; }
+blockquote { border-left: 4px solid #e9783d; margin-left: 0; padding-left: 15px; font-style: italic; }
+hr { border: 0; border-top: 1px solid #eee5d9; }
+img { border: 0; max-width: 100%; }
+
+/* FOOTER */
+#footer { padding: 24px 7%; background-color: #272d28; color: #eee8df; font-size: 13px; }
+
+/* CHALLENGE #7: BLOCK, INLINE, CLASS, ID */
+.highlight { background-color: #fbe3c4; padding: 0 4px; font-weight: bold; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; color: #ffffff; }
+.easy { background-color: #486b55; }
+.medium { background-color: #e9873d; }
+.demo-inline { background-color: #486b55; color: #ffffff; padding: 2px 8px; }
+.info-box { background-color: #f7e8d7; border-left: 4px solid #800000; padding: 10px 16px; margin: 16px 0; }
+.info-box p { margin: 0; }
+.demo-block { background-color: #f7e8d7; border: 1px solid #d9c9b3; padding: 8px 12px; margin-bottom: 6px; }
+.lead { font-size: 18px; font-style: italic; }
+.section-title { color: #486b55; border-bottom: 2px solid #e9873d; padding-bottom: 4px; }
+.quote-box { background-color: #f7e8d7; padding: 10px 15px; font-size: 18px; }
+.term { font-weight: bold; color: #800000; }
+.dashed { border-top: 2px dashed #e9873d; }
+#featured, #popular, #categories, #terms, #story, #find, #mission, #facts, #join, #demo, #videos { margin-bottom: 30px; }
+.page-links { padding-left: 18px; }
+.back-top { text-align: right; margin: 0; }
+.back-top a { color: #fbe3c4; }
+
+/* CHALLENGE #9: VIDEO */
+.video-grid { display: flex; flex-wrap: wrap; gap: 24px; }
+.video-card { flex: 1 1 320px; box-sizing: border-box; background-color: #ffffff; border: 1px solid #d9c9b3; border-radius: 8px; padding: 14px; }
+.video-card h3 { margin-top: 0; }
+.video-frame { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 6px; background-color: #000000; }
+.video-frame iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+video { display: block; width: 100%; height: auto; border-radius: 6px; background-color: #000000; }
+
+/* CHALLENGE #9: CONTACT FORM DESIGN */
+.form-box { background-color: #ffffff; border: 1px solid #d9c9b3; border-top: 6px solid #800000; border-radius: 8px; padding: 24px; max-width: 640px; }
+.form-box fieldset { border: 0; background-color: transparent; max-width: none; padding: 0; margin: 0 0 18px 0; }
+.form-box legend { font-family: Georgia, serif; font-size: 20px; color: #800000; padding: 0; margin-bottom: 12px; }
+.form-row { display: flex; flex-wrap: wrap; gap: 16px; }
+.form-group { flex: 1 1 220px; margin-bottom: 14px; }
+.form-group label { display: block; font-size: 14px; font-weight: bold; color: #24221f; margin-bottom: 5px; }
+.form-group input[type="text"], .form-group input[type="email"], .form-group input[type="tel"], .form-group select, .form-group textarea { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #cfc4b5; border-radius: 6px; background-color: #fffdf8; font-family: Arial, Helvetica, sans-serif; font-size: 15px; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #800000; box-shadow: 0 0 0 3px #f7e8d7; }
+.choice-group { margin-bottom: 14px; }
+.choice-title { display: block; font-size: 14px; font-weight: bold; color: #24221f; margin-bottom: 6px; }
+.choice-group label { margin-right: 16px; color: #24221f; }
+.required { color: #c0392b; }
+.form-note { font-size: 13px; color: #77716a; }
+.btn { background-color: #800000; color: #ffffff; border: none; border-radius: 6px; padding: 11px 26px; font-size: 15px; font-weight: bold; cursor: pointer; }
+.btn:hover { background-color: #5c0f0f; }
+.btn-secondary { background-color: #f7e8d7; color: #800000; border: 1px solid #800000; }
+.btn-secondary:hover { background-color: #efd6b8; }
+
+/* CHALLENGE #10: RESPONSIVE GRID OF DISH CARDS */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+.card { background-color: #ffffff; border: 1px solid #d9c9b3; border-radius: 8px; overflow: hidden; }
+.card img { display: block; width: 100%; height: 150px; object-fit: cover; }
+.card-body { padding: 12px 14px; }
+.card-body h3 { font-size: 18px; margin: 0 0 4px 0; }
+.card-body p { font-size: 13px; margin: 0 0 8px 0; }
+
+/* CHALLENGE #10: RESPONSIVE LAYOUT (media queries) */
+
+/* Very wide screens: more space at the sides */
+@media (min-width: 1600px) {
+    #header, #hero, #footer { padding-left: 12%; padding-right: 12%; }
+    .layout { padding: 0 12%; }
+}
+
+/* Wide screens: each recipe shows the photo on the left and the text on the right */
+@media (min-width: 1200px) {
+    article { display: grid; grid-template-columns: 320px 1fr; column-gap: 24px; }
+    article .recipe-photo { grid-column: 1; grid-row: 1 / span 9; align-self: start; margin-top: 0; }
+}
+
+/* Tablet and smaller: one column, sidebar moves below the content */
+@media (max-width: 900px) {
+    .layout { flex-direction: column; gap: 0; }
+    #sidebar { width: auto; margin: 0 0 40px 0; align-self: stretch; }
+    .logo, #nav { float: none; }
+    #nav { margin-top: 12px; }
+    #nav ul { display: flex; flex-wrap: wrap; gap: 4px; }
+}
+
+/* Phone: smaller spacing, 2 x 2 menu, 2-column cards, full-width form fields */
+@media (max-width: 600px) {
+    #header { padding: 14px 5%; }
+    .layout { padding: 0 5%; }
+    #hero { padding: 40px 5%; }
+    #nav li { flex: 1 1 calc(50% - 4px); }
+    #nav a { padding: 12px 10px; text-align: center; }
+    .cta { display: block; text-align: center; }
+    .card-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .card img { height: 110px; }
+    .card-body { padding: 10px; }
+    .card-body h3 { font-size: 15px; }
+    table { display: block; overflow-x: auto; }
+    fieldset { padding: 14px; }
+    input[type="text"], input[type="email"], select, textarea { width: 100%; box-sizing: border-box; }
+    .recipe-photo { max-width: 100%; height: 180px; }
+    .form-box { padding: 16px; }
+    .back-top { text-align: left; }
+    #footer { padding: 20px 5%; }
+}
+
+/* Small phones: one column of cards */
+@media (max-width: 380px) {
+    .card-grid { grid-template-columns: 1fr; }
+}
