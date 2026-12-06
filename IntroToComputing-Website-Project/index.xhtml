@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <!-- Character set -->
+    <meta charset="UTF-8" />
+    <!-- Responsive: makes the page fit any screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Description shown in search results -->
+    <meta name="description" content="Explore well-loved dishes from around the world with easy ingredients and cooking steps." />
+    <!-- Keywords for search engines -->
+    <meta name="keywords" content="recipes, world cuisine, cooking, famous dishes, FamousBites" />
+    <!-- Page author -->
+    <meta name="author" content="Your Name" />
+    <!-- Instructions for search engine robots -->
+    <meta name="robots" content="index, follow" />
+    <!-- Page title (browser tab) -->
+    <title>FamousBites: Recipes Around the World</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <!-- Internal CSS (applies to this page only) -->
+    <style type="text/css">
+        #hero { border-bottom: 4px solid #800000; }
+        table tr:nth-child(even) td { background-color: #fbf3e6; }
+        table tr:hover td { background-color: #f7e8d7; }
+        th { text-transform: uppercase; letter-spacing: 1px; font-size: 13px; }
+        dt { font-weight: bold; color: #486b55; }
+    </style>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico?v=3" />
+    <link rel="shortcut icon" href="images/favicon.ico?v=3" />
+</head>
+<body id="top">
+    <header id="header">
+        <div class="logo">
+            <img src="images/gemini-svg.svg" alt="FamousBites Logo" width="36" />
+            Famous<span>Bites.</span>
+        </div>
+        <nav id="nav">
+            <ul>
+                <li><a class="active" href="index.xhtml">Home</a></li>
+                <li><a href="recipes.xhtml">Recipes</a></li>
+                <li><a href="about.xhtml">About</a></li>
+                <li><a href="contact.xhtml">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <p class="eyebrow">A world of flavor, one dish at a time</p>
+        <h1>Discover your next favorite meal.</h1>
+        <p>Explore <span class="highlight">well-loved dishes</span> from around the world. Find easy-to-follow ingredients and cooking steps, whether you're a <em>beginner</em> or a <em>kitchen enthusiast</em>.</p>
+        <p><a class="cta" href="recipes.xhtml">Explore recipes</a></p>
+    </section>
+
+    <div class="layout">
+        <main id="content">
+            <!-- How To: Alerts (the close button code is in script.js) -->
+            <div class="alert">
+                <span class="closebtn">&#215;</span>
+                <strong>Welcome!</strong> New recipes are added every week, so check back soon.
+            </div>
+
+            <!-- How To: Slideshow (the code is in script.js) -->
+            <section id="slideshow">
+                <p class="eyebrow">Dish of the day</p>
+                <h2>Slideshow</h2>
+                <div class="slideshow">
+                    <div class="slide fade">
+                        <img src="images/chickenadobo.jpg" alt="Chicken adobo served with rice" />
+                        <div class="slide-caption">Chicken Adobo</div>
+                    </div>
+                    <div class="slide fade">
+                        <img src="images/Margherita-Pizza.jpg" alt="Margherita pizza with basil" />
+                        <div class="slide-caption">Margherita Pizza</div>
+                    </div>
+                    <div class="slide fade">
+                        <img src="images/mangograham.jpg" alt="Layered mango graham dessert" />
+                        <div class="slide-caption">Mango Graham</div>
+                    </div>
+                    <div class="slide fade">
+                        <img src="images/Pad-Thai.jpg" alt="Plate of pad thai with peanuts and lime" />
+                        <div class="slide-caption">Pad Thai</div>
+                    </div>
+                    <button type="button" class="slide-prev" title="Previous">&#10094;</button>
+                    <button type="button" class="slide-next" title="Next">&#10095;</button>
+                    <div class="dots">
+                        <span class="dot" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                        <span class="dot" data-slide="3"></span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="featured">
+                <p class="eyebrow">Fresh from the kitchen</p>
+                <h2>Featured dishes</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <img src="images/chickenadobo.jpg" alt="Chicken adobo served with rice" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#chicken-adobo">Chicken Adobo</a></h3>
+                            <p class="sub">Philippines &#183; 50 mins</p>
+                            <span class="badge easy">Easy</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/Spaghetti-Bolognese.jpg" alt="Spaghetti with meat sauce" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#spaghetti-bolognese">Spaghetti Bolognese</a></h3>
+                            <p class="sub">Italy &#183; 45 mins</p>
+                            <span class="badge easy">Easy</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/classic-cheeseburger.jpg" alt="Cheeseburger with lettuce and tomato" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#classic-cheese-burger">Classic Cheese Burger</a></h3>
+                            <p class="sub">United States &#183; 25 mins</p>
+                            <span class="badge easy">Easy</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/Margherita-Pizza.jpg" alt="Margherita pizza with basil" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#margherita-pizza">Margherita Pizza</a></h3>
+                            <p class="sub">Italy &#183; 35 mins</p>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/Japanese-chicken-teriyaki.jpg" alt="Glazed chicken teriyaki" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#japanese-chicken-teriyaki">Japanese Chicken Teriyaki</a></h3>
+                            <p class="sub">Japan &#183; 30 mins</p>
+                            <span class="badge easy">Easy</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/pancakes.jpg" alt="Stack of pancakes with syrup" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#pancakes">Pancakes</a></h3>
+                            <p class="sub">United States &#183; 20 mins</p>
+                            <span class="badge easy">Easy</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/mangograham.jpg" alt="Layered mango graham dessert" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#mango-graham">Mango Graham</a></h3>
+                            <p class="sub">Philippines &#183; 20 mins</p>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/Pad-Thai.jpg" alt="Plate of pad thai with peanuts and lime" />
+                        <div class="card-body">
+                            <h3><a href="recipes.xhtml#pad-thai">Pad Thai</a></h3>
+                            <p class="sub">Thailand &#183; 30 mins</p>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="popular">
+                <p class="eyebrow">The recipe collection</p>
+                <h2>Popular recipes</h2>
+                <p class="sub">A few famous favorites to get you started.</p>
+
+                <div class="info-box">
+                    <p><strong>Tip:</strong> Type in the search box to filter the table by dish, country, category or level.</p>
+                </div>
+
+                <!-- How To: Filter Table (the code is in script.js) -->
+                <form action="recipes.xhtml" method="get">
+                    <p>
+                        <label for="search">Search:</label>
+                        <input type="text" id="search" name="q" size="30" placeholder="Try pasta, Italy or Easy" />
+                        <label for="sort">Sort by:</label>
+                        <select id="sort" name="sort">
+                            <option value="default" selected="selected">Featured</option>
+                            <option value="time">Shortest Cooking Time</option>
+                            <option value="name">Name A-Z</option>
+                        </select>
+                        <input type="submit" value="GO" />
+                    </p>
+                </form>
+
+                <table>
+                    <caption>All dishes</caption>
+                    <tr>
+                        <th>Dish</th>
+                        <th>Country</th>
+                        <th>Category</th>
+                        <th>Time</th>
+                        <th>Level</th>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#chicken-adobo">Chicken Adobo</a></td>
+                        <td>Philippines</td>
+                        <td>Asian</td>
+                        <td>50 mins</td>
+                        <td><span class="badge easy">Easy</span></td>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#spaghetti-bolognese">Spaghetti Bolognese</a></td>
+                        <td>Italy</td>
+                        <td>Italian</td>
+                        <td>45 mins</td>
+                        <td><span class="badge easy">Easy</span></td>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#classic-cheese-burger">Classic Cheese Burger</a></td>
+                        <td>United States</td>
+                        <td>American</td>
+                        <td>25 mins</td>
+                        <td><span class="badge easy">Easy</span></td>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#margherita-pizza">Margherita Pizza</a></td>
+                        <td>Italy</td>
+                        <td>Italian</td>
+                        <td>35 mins</td>
+                        <td><span class="badge medium">Medium</span></td>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#japanese-chicken-teriyaki">Japanese Chicken Teriyaki</a></td>
+                        <td>Japan</td>
+                        <td>Asian</td>
+                        <td>30 mins</td>
+                        <td><span class="badge easy">Easy</span></td>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#pancakes">Pancakes</a></td>
+                        <td>United States</td>
+                        <td>American</td>
+                        <td>20 mins</td>
+                        <td><span class="badge easy">Easy</span></td>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#mango-graham">Mango Graham</a></td>
+                        <td>Philippines</td>
+                        <td>Dessert</td>
+                        <td>20 mins</td>
+                        <td><span class="badge medium">Medium</span></td>
+                    </tr>
+                    <tr>
+                        <td><a href="recipes.xhtml#pad-thai">Pad Thai</a></td>
+                        <td>Thailand</td>
+                        <td>Asian</td>
+                        <td>30 mins</td>
+                        <td><span class="badge medium">Medium</span></td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="categories">
+                <h2>Browse by category</h2>
+                <!-- How To: Tabs (the code is in script.js) -->
+                <div class="tab-bar">
+                    <button type="button" class="tablink" data-tab="tab-asian">Asian</button>
+                    <button type="button" class="tablink" data-tab="tab-italian">Italian</button>
+                    <button type="button" class="tablink" data-tab="tab-american">American</button>
+                    <button type="button" class="tablink" data-tab="tab-dessert">Dessert</button>
+                </div>
+                <div id="tab-asian" class="tabcontent">
+                    <ul>
+                        <li><a href="recipes.xhtml#chicken-adobo">Chicken Adobo</a></li>
+                        <li><a href="recipes.xhtml#japanese-chicken-teriyaki">Japanese Chicken Teriyaki</a></li>
+                        <li><a href="recipes.xhtml#pad-thai">Pad Thai</a></li>
+                    </ul>
+                </div>
+                <div id="tab-italian" class="tabcontent">
+                    <ul>
+                        <li><a href="recipes.xhtml#spaghetti-bolognese">Spaghetti Bolognese</a></li>
+                        <li><a href="recipes.xhtml#margherita-pizza">Margherita Pizza</a></li>
+                    </ul>
+                </div>
+                <div id="tab-american" class="tabcontent">
+                    <ul>
+                        <li><a href="recipes.xhtml#classic-cheese-burger">Classic Cheese Burger</a></li>
+                        <li><a href="recipes.xhtml#pancakes">Pancakes</a></li>
+                    </ul>
+                </div>
+                <div id="tab-dessert" class="tabcontent">
+                    <ul>
+                        <li><a href="recipes.xhtml#mango-graham">Mango Graham</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="terms">
+                <h2>Cooking Terms</h2>
+                <p class="sub">Hover over a term to see what it means.</p>
+                <!-- How To: Tooltips (pure CSS) -->
+                <dl>
+                    <dt><span class="tooltip">Al Dente<span class="tooltiptext">Italian for "to the tooth": firm, not soft</span></span></dt>
+                    <dd>Pasta cooked until firm to the bite.</dd>
+                    <dt><span class="tooltip">Simmer<span class="tooltiptext">Small bubbles, lower than a full boil</span></span></dt>
+                    <dd>Cooking gently just below the boiling point.</dd>
+                    <dt><span class="tooltip">Marinate<span class="tooltiptext">Gives food flavor and makes it tender</span></span></dt>
+                    <dd>Soaking food in a seasoned liquid before cooking.</dd>
+                </dl>
+
+                <blockquote>
+                    <p>Good food has no borders.</p>
+                </blockquote>
+                <hr />
+            </section>
+        </main>
+
+        <aside id="sidebar">
+            <h3>On this page</h3>
+            <ul class="page-links">
+                <li><a href="#slideshow">Slideshow</a></li>
+                <li><a href="#featured">Featured dishes</a></li>
+                <li><a href="#popular">Popular recipes</a></li>
+                <li><a href="#categories">Browse by category</a></li>
+                <li><a href="#terms">Cooking terms</a></li>
+            </ul>
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="recipes.xhtml#chicken-adobo">Chicken Adobo</a></li>
+                <li><a href="recipes.xhtml#pad-thai">Pad Thai</a></li>
+                <li><a href="recipes.xhtml#mango-graham">Mango Graham</a></li>
+                <li><a href="contact.xhtml">Share a recipe</a></li>
+            </ul>
+            <h3>Cooking tip</h3>
+            <p>Read the whole recipe once before you start cooking.</p>
+        </aside>
+    </div>
+
+    <footer id="footer">
+        <p class="back-top"><a href="#top">Back to top</a></p>
+        <p><strong>FamousBites.</strong> Made for curious cooks and hungry food lovers.<br />
+        Recipe times are estimates. Enjoy cooking!</p>
+    </footer>
+
+    <!-- JavaScript file with the How To features -->
+    <script src="script.js"></script>
+</body>
+</html>

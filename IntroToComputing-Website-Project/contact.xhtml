@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <!-- Character set -->
+    <meta charset="UTF-8" />
+    <!-- Responsive: makes the page fit any screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact FamousBites to share a recipe, send feedback or ask a question." />
+    <meta name="keywords" content="contact, contact form, share a recipe, famous dishes, FamousBites" />
+    <meta name="author" content="Your Name" />
+    <meta name="robots" content="index, follow" />
+    <title>FamousBites: Contact</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico?v=3" />
+    <link rel="shortcut icon" href="images/favicon.ico?v=3" />
+</head>
+<body>
+    <header id="header">
+        <div class="logo">
+            <img src="images/gemini-svg.svg" alt="FamousBites Logo" width="36" />
+            Famous<span>Bites.</span>
+        </div>
+        <nav id="nav">
+            <ul>
+                <li><a href="index.xhtml">Home</a></li>
+                <li><a href="recipes.xhtml">Recipes</a></li>
+                <li><a href="about.xhtml">About</a></li>
+                <li><a class="active" href="contact.xhtml">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="layout">
+        <main id="content">
+            <section>
+                <p class="eyebrow">Join the table</p>
+                <h2>Contact Us</h2>
+                <p>Do you have a famous dish from your country? Tell us about it, or send us your feedback and questions.</p>
+
+                <!-- Contact form with design (styled with the form-box classes in styles.css) -->
+                <form action="#" method="post" class="form-box">
+                    <fieldset>
+                        <legend>Your details</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" placeholder="Your full name" required="required" />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required="required" />
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone (optional)</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Your phone number" />
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country</label>
+                                <select id="country" name="country">
+                                    <option value="">Select a country</option>
+                                    <option value="philippines">Philippines</option>
+                                    <option value="usa">USA</option>
+                                    <option value="italy">Italy</option>
+                                    <option value="japan">Japan</option>
+                                    <option value="thailand">Thailand</option>
+                                    <option value="mexico">Mexico</option>
+                                    <option value="india">India</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Your message</legend>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="recipe">Share a recipe</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="question">Question</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="choice-group">
+                            <span class="choice-title">Recipe category</span>
+                            <input type="radio" id="main" name="meal" value="main" checked="checked" />
+                            <label for="main">Main dish</label>
+                            <input type="radio" id="dessert" name="meal" value="dessert" />
+                            <label for="dessert">Dessert</label>
+                        </div>
+                        <div class="form-group">
+                            <label for="recipe">Message <span class="required">*</span></label>
+                            <textarea id="recipe" name="recipe" rows="6" cols="40" placeholder="Write your recipe or message here" required="required"></textarea>
+                        </div>
+                        <!-- How To: Toggle Switch (pure CSS) -->
+                        <div class="choice-group">
+                            <label class="switch" for="news">
+                                <input type="checkbox" id="news" name="news" value="yes" />
+                                <span class="slider"></span>
+                            </label>
+                            <span class="switch-text">Send me new recipes</span>
+                        </div>
+                        <p class="form-note"><span class="required">*</span> Required fields</p>
+                        <p>
+                            <input type="submit" value="Send message" class="btn" />
+                            <input type="reset" value="Clear" class="btn btn-secondary" />
+                        </p>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+
+        <aside id="sidebar">
+            <h3>Other ways to reach us</h3>
+            <p>Email: hello@famousbites.example</p>
+            <p class="sub">Replace this with your own email address.</p>
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="recipes.xhtml#videos">Watch the videos</a></li>
+                <li><a href="recipes.xhtml#chicken-adobo">Chicken Adobo</a></li>
+                <li><a href="recipes.xhtml#pad-thai">Pad Thai</a></li>
+                <li><a href="recipes.xhtml#mango-graham">Mango Graham</a></li>
+            </ul>
+            <h3>Cooking tip</h3>
+            <p>Read the whole recipe once before you start cooking.</p>
+        </aside>
+    </div>
+
+    <footer id="footer">
+        <p><strong>FamousBites.</strong> Made for curious cooks and hungry food lovers.<br />
+        Recipe times are estimates. Enjoy cooking!</p>
+    </footer>
+
+    <!-- JavaScript file with the How To features -->
+    <script src="script.js"></script>
+</body>
+</html>

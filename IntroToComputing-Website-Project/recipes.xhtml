@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <!-- Character set -->
+    <meta charset="UTF-8" />
+    <!-- Responsive: makes the page fit any screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Description shown in search results -->
+    <meta name="description" content="Step-by-step recipes and videos for Chicken Adobo, Pad Thai, Mango Graham and more famous dishes." />
+    <!-- Keywords for search engines -->
+    <meta name="keywords" content="recipes, recipe videos, ingredients, cooking steps, chicken adobo, pad thai, mango graham" />
+    <!-- Page author -->
+    <meta name="author" content="Your Name" />
+    <!-- Instructions for search engine robots -->
+    <meta name="robots" content="index, follow" />
+    <!-- Page title (browser tab) -->
+    <title>FamousBites: Recipes</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <!-- Internal CSS (applies to this page only) -->
+    <style type="text/css">
+        article { border-bottom: 1px solid #d9c9b3; padding-bottom: 20px; }
+        .recipe-photo { border: 3px solid #800000; box-shadow: 4px 4px 0 #f7e8d7; }
+        h4 { font-family: Georgia, serif; color: #486b55; margin: 14px 0 4px 0; }
+        article li { line-height: 1.6; }
+        .dish-video { max-width: 560px; margin-top: 8px; }
+        .local-video { max-width: 560px; }
+    </style>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico?v=3" />
+    <link rel="shortcut icon" href="images/favicon.ico?v=3" />
+</head>
+<body>
+    <header id="header">
+        <div class="logo">
+            <img src="images/gemini-svg.svg" alt="FamousBites Logo" width="36" />
+            Famous<span>Bites.</span>
+        </div>
+        <nav id="nav">
+            <ul>
+                <li><a href="index.xhtml">Home</a></li>
+                <li><a class="active" href="recipes.xhtml">Recipes</a></li>
+                <li><a href="about.xhtml">About</a></li>
+                <li><a href="contact.xhtml">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="layout">
+        <main id="content">
+            <section>
+                <p class="eyebrow">The recipe collection</p>
+                <h2>All recipes</h2>
+                <p class="sub">Eight famous dishes with ingredients, cooking steps and a video for each one.</p>
+            </section>
+
+            <section id="videos">
+                <p class="eyebrow">Watch and cook</p>
+                <h2>Featured video</h2>
+                <div class="video-grid">
+                    <div class="video-card local-video">
+                        <h3>Chicken Adobo (local mp4 file)</h3>
+                        <!-- Local video: mp4 file stored in the videos folder -->
+                        <video controls="controls" preload="metadata" poster="images/chickenadobo.jpg">
+                            <source src="videos/chicken-adobo.mp4" type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </video>
+                        <p class="sub">This video is a file stored in the project's videos folder.</p>
+                    </div>
+                </div>
+            </section>
+
+            <article id="chicken-adobo">
+                <p class="tag">Philippines &#183; Asian</p>
+                <h3>Chicken Adobo</h3>
+                <img class="recipe-photo" src="images/chickenadobo.jpg" alt="Chicken adobo served with rice" />
+                <p class="sub">50 mins &#183; Easy</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>1 kg chicken pieces</li>
+                    <li>1/2 cup soy sauce</li>
+                    <li>1/3 cup vinegar</li>
+                    <li>6 cloves garlic, crushed</li>
+                    <li>2 bay leaves and 1 tsp peppercorns</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Marinate the chicken in soy sauce and garlic for 30 minutes.</li>
+                    <li>Add the chicken, marinade, vinegar, bay leaves and peppercorns to a pot.</li>
+                    <li>Simmer for 30 to 40 minutes until the chicken is tender.</li>
+                    <li>Reduce the sauce a little and serve with rice.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <!-- Embedded video: iframe loads the video from YouTube -->
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/wwapBsT0oc8" title="Chicken Adobo recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+
+            <article id="spaghetti-bolognese">
+                <p class="tag">Italy &#183; Italian</p>
+                <h3>Spaghetti Bolognese</h3>
+                <img class="recipe-photo" src="images/Spaghetti-Bolognese.jpg" alt="Spaghetti with meat sauce" />
+                <p class="sub">45 mins &#183; Easy</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>400 g spaghetti</li>
+                    <li>500 g ground beef</li>
+                    <li>1 onion and 2 cloves garlic, chopped</li>
+                    <li>400 g crushed tomatoes</li>
+                    <li>Salt, pepper and dried oregano</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Cook the onion and garlic in a pan, then brown the beef.</li>
+                    <li>Add the tomatoes and seasoning and simmer for 25 minutes.</li>
+                    <li>Boil the spaghetti until al dente and drain.</li>
+                    <li>Serve the sauce over the pasta.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/I47pr0bCijk" title="Spaghetti Bolognese recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+
+            <article id="classic-cheese-burger">
+                <p class="tag">United States &#183; American</p>
+                <h3>Classic Cheese Burger</h3>
+                <img class="recipe-photo" src="images/classic-cheeseburger.jpg" alt="Cheeseburger with lettuce and tomato" />
+                <p class="sub">25 mins &#183; Easy</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>500 g ground beef</li>
+                    <li>4 burger buns</li>
+                    <li>4 slices cheese</li>
+                    <li>Lettuce, tomato and onion</li>
+                    <li>Salt and pepper</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Shape the beef into four patties and season them.</li>
+                    <li>Cook the patties for 4 minutes on each side.</li>
+                    <li>Add the cheese in the last minute so it melts.</li>
+                    <li>Toast the buns and build the burgers with the toppings.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/C3QC_mdVwzw" title="Classic Cheese Burger recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+
+            <article id="margherita-pizza">
+                <p class="tag">Italy &#183; Italian</p>
+                <h3>Margherita Pizza</h3>
+                <img class="recipe-photo" src="images/Margherita-Pizza.jpg" alt="Margherita pizza with basil" />
+                <p class="sub">35 mins &#183; Medium</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>1 pizza dough</li>
+                    <li>1/2 cup tomato sauce</li>
+                    <li>200 g fresh mozzarella</li>
+                    <li>Fresh basil leaves</li>
+                    <li>Olive oil and salt</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Heat the oven to its highest setting.</li>
+                    <li>Stretch the dough and spread the tomato sauce on top.</li>
+                    <li>Add the mozzarella and bake for 10 to 12 minutes.</li>
+                    <li>Top with basil and a drizzle of olive oil.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/4VSW29yWPlA" title="Margherita Pizza recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+
+            <article id="japanese-chicken-teriyaki">
+                <p class="tag">Japan &#183; Asian</p>
+                <h3>Japanese Chicken Teriyaki</h3>
+                <img class="recipe-photo" src="images/Japanese-chicken-teriyaki.jpg" alt="Glazed chicken teriyaki" />
+                <p class="sub">30 mins &#183; Easy</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>4 chicken thighs</li>
+                    <li>3 tbsp soy sauce</li>
+                    <li>3 tbsp mirin</li>
+                    <li>2 tbsp sugar</li>
+                    <li>1 tsp grated ginger</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Mix the soy sauce, mirin, sugar and ginger.</li>
+                    <li>Pan-fry the chicken skin side down until golden.</li>
+                    <li>Pour in the sauce and cook until it becomes a glaze.</li>
+                    <li>Slice and serve with rice.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/jbRr01FqINo" title="Japanese Chicken Teriyaki recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+
+            <article id="pancakes">
+                <p class="tag">United States &#183; American</p>
+                <h3>Pancakes</h3>
+                <img class="recipe-photo" src="images/pancakes.jpg" alt="Stack of pancakes with syrup" />
+                <p class="sub">20 mins &#183; Easy</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>1 1/2 cups flour</li>
+                    <li>1 tbsp sugar and 2 tsp baking powder</li>
+                    <li>1 egg</li>
+                    <li>1 1/4 cups milk</li>
+                    <li>3 tbsp melted butter</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Mix the dry ingredients in a bowl.</li>
+                    <li>Whisk in the egg, milk and butter until just combined.</li>
+                    <li>Pour small rounds onto a hot pan.</li>
+                    <li>Flip when bubbles form and serve with syrup.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/NCMKedZvnyI" title="Pancakes recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+
+            <article id="mango-graham">
+                <p class="tag">Philippines &#183; Dessert</p>
+                <h3>Mango Graham</h3>
+                <img class="recipe-photo" src="images/mangograham.jpg" alt="Layered mango graham dessert" />
+                <p class="sub">20 mins &#183; Medium</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>3 ripe mangoes, sliced</li>
+                    <li>1 pack graham crackers</li>
+                    <li>2 cups all-purpose cream</li>
+                    <li>1 can condensed milk</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Mix the cream and condensed milk.</li>
+                    <li>Layer the crackers, cream mixture and mango slices in a dish.</li>
+                    <li>Repeat the layers until the dish is full.</li>
+                    <li>Chill for at least 4 hours before serving.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/k054XubmTsk" title="Mango Graham recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+
+            <article id="pad-thai">
+                <p class="tag">Thailand &#183; Asian</p>
+                <h3>Pad Thai</h3>
+                <img class="recipe-photo" src="images/Pad-Thai.jpg" alt="Plate of pad thai with peanuts and lime" />
+                <p class="sub">30 mins &#183; Medium</p>
+                <h4>Ingredients</h4>
+                <ul>
+                    <li>200 g rice noodles</li>
+                    <li>200 g shrimp or tofu</li>
+                    <li>2 eggs</li>
+                    <li>3 tbsp pad thai sauce</li>
+                    <li>Bean sprouts, crushed peanuts and lime</li>
+                </ul>
+                <h4>Steps</h4>
+                <ol>
+                    <li>Soak the rice noodles in warm water until soft.</li>
+                    <li>Stir-fry the shrimp or tofu, then scramble in the eggs.</li>
+                    <li>Add the noodles and sauce and toss until coated.</li>
+                    <li>Top with bean sprouts, peanuts and a squeeze of lime.</li>
+                </ol>
+                <h4>Watch the video</h4>
+                <div class="dish-video">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/eUGb-mLQVMw" title="Pad Thai recipe video" allowfullscreen="allowfullscreen"></iframe>
+                    </div>
+                </div>
+            </article>
+        </main>
+
+        <aside id="sidebar">
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="recipes.xhtml#videos">Featured video</a></li>
+                <li><a href="recipes.xhtml#chicken-adobo">Chicken Adobo</a></li>
+                <li><a href="recipes.xhtml#pad-thai">Pad Thai</a></li>
+                <li><a href="recipes.xhtml#mango-graham">Mango Graham</a></li>
+                <li><a href="contact.xhtml">Share a recipe</a></li>
+            </ul>
+            <h3>Cooking tip</h3>
+            <p>Read the whole recipe once before you start cooking.</p>
+        </aside>
+    </div>
+
+    <footer id="footer">
+        <p><strong>FamousBites.</strong> Made for curious cooks and hungry food lovers.<br />
+        Recipe times are estimates. Enjoy cooking!</p>
+    </footer>
+</body>
+
+
+    <script src="script.js"></script>
+</html>
